@@ -231,6 +231,7 @@ exports.getAllOrders = () => {
           o.address,
           o.payment_method,
           o.status,
+          o.Contact,
           o.created_at
       FROM orders o
       JOIN users u ON o.user_id = u.id
